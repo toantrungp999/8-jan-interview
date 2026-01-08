@@ -1,0 +1,9 @@
+.inventory-item {
+    flex: 1 1 10rem;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    border-radius: 0.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}

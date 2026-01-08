@@ -1,0 +1,14 @@
+.shopping-cart-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    border-radius: 0.25rem;
+
+    &__control {
+        display: flex;
+        gap: 0.25rem;
+        justify-content: space-between;
+    }
+}
